@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museo Digital Otomí</title>
+    <meta name="theme-color" content="#264b3c">
+    <meta name="description" content="Un recorrido digital por la cultura, las tradiciones y los sabores de Aculco.">
+    <link rel="stylesheet" href="estlos.css">
+</head>
+<body>
+
+<header class="hero" id="inicio">
+    <div class="hero__content">
+        <p class="eyebrow">Memoria viva · Estado de México</p>
+        <h1>Museo Digital<br><span>de la Cultura Otomí</span></h1>
+        <p class="hero__subtitle">Aculco: un lugar donde la historia, las tradiciones y los sabores se encuentran.</p>
+        <a class="button button--light" href="#intro">Comienza el recorrido <span aria-hidden="true">↓</span></a>
+    </div>
+    <span class="hero__seal" aria-hidden="true">ACULCO<br>TIERRA DE HISTORIAS</span>
+</header>
+
+<nav class="site-nav" aria-label="Navegación principal">
+    <a class="site-nav__brand" href="#inicio">Museo Otomí</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menú</button>
+    <div class="site-nav__links" id="nav-links">
+        <a href="#intro">El museo</a>
+        <a href="#galeria">Galería</a>
+        <a href="#sabores">Sabores</a>
+        <a href="#glosario">Glosario</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#propuestas">Preservación</a>
+    </div>
+</nav>
+
+<main>
+<section class="section intro" id="intro">
+    <div class="section-heading">
+        <p class="eyebrow">Un patrimonio que vive</p>
+        <h2>Bienvenidos a Aculco</h2>
+    </div>
+    <div class="intro__copy">
+        <p class="lead">Este museo digital celebra la presencia y la herencia otomí en Aculco, y busca acercar sus historias a nuevas generaciones.</p>
+        <p>La lengua, los saberes, la vestimenta y las expresiones de cada comunidad forman parte de una memoria que se comparte y se transforma. Este recorrido es una invitación a conocerla con respeto y curiosidad.</p>
+        <p class="aside-note"><strong>También se descubre con el paladar:</strong> la cocina de Aculco reúne ingredientes, recetas familiares y productos locales que cuentan historias de la vida cotidiana.</p>
+    </div>
+</section>
+
+<section class="section section--tinted" id="galeria">
+    <div class="section-heading">
+        <p class="eyebrow">Personas, costumbres y comunidad</p>
+        <h2>Galería de Aculco</h2>
+        <p>Explora las imágenes y haz clic en cualquiera para verla en grande.</p>
+    </div>
+    <div class="gallery">
+        <figure class="gallery-card">
+            <button class="gallery-card__image" type="button" data-image="imagenes/Ind%C3%ADgena_Artesana_de_Aculco.jpg" data-caption="Una artesana de Aculco comparte su trabajo y sus creaciones.">
+                <img src="imagenes/Ind%C3%ADgena_Artesana_de_Aculco.jpg" alt="Artesana de Aculco junto a muñecas y artesanías textiles" loading="lazy">
+                <span class="image-zoom" aria-hidden="true">Ver imagen ↗</span>
+            </button>
+            <figcaption><h3>Manos que crean</h3><p>El trabajo artesanal conserva técnicas y saberes que pasan de una generación a otra.</p></figcaption>
+        </figure>
+        <figure class="gallery-card">
+            <button class="gallery-card__image" type="button" data-image="imagenes/imagen%201.jpeg" data-caption="Artesanías y muñecas tradicionales en un puesto de Aculco.">
+                <img src="imagenes/imagen%201.jpeg" alt="Puesto de artesanías con muñecas y textiles bordados" loading="lazy">
+                <span class="image-zoom" aria-hidden="true">Ver imagen ↗</span>
+            </button>
+            <figcaption><h3>Arte popular</h3><p>Colores, bordados y figuras reflejan la creatividad de quienes elaboran cada pieza.</p></figcaption>
+        </figure>
+        <figure class="gallery-card">
+            <button class="gallery-card__image" type="button" data-image="imagenes/aculco.jpeg" data-caption="Cascada y paisaje natural de Aculco.">
+                <img src="imagenes/aculco.jpeg" alt="Cascada entre formaciones rocosas y vegetación en Aculco" loading="lazy">
+                <span class="image-zoom" aria-hidden="true">Ver imagen ↗</span>
+            </button>
+            <figcaption><h3>La naturaleza de Aculco</h3><p>Sus cascadas y paisajes naturales son parte de la belleza de este Pueblo Mágico.</p></figcaption>
+        </figure>
+        <figure class="gallery-card">
+            <button class="gallery-card__image" type="button" data-image="imagenes/ACULCO2.webp" data-caption="Productos locales que forman parte de la identidad gastronómica de Aculco.">
+                <img src="imagenes/ACULCO2.webp" alt="Quesos artesanales y productos locales de Aculco" loading="lazy">
+                <span class="image-zoom" aria-hidden="true">Ver imagen ↗</span>
+            </button>
+            <figcaption><h3>Sabores de Aculco</h3><p>Los quesos y productos locales forman parte de la identidad gastronómica del pueblo.</p></figcaption>
+        </figure>
+        <figure class="gallery-card">
+            <button class="gallery-card__image" type="button" data-image="imagenes/comidaa.webp" data-caption="Un platillo servido en una mesa local, muestra de la gastronomía de Aculco.">
+                <img src="imagenes/comidaa.webp" alt="Platillo tradicional servido en un plato de barro" loading="lazy">
+                <span class="image-zoom" aria-hidden="true">Ver imagen ↗</span>
+            </button>
+            <figcaption><h3>Cocina con historia</h3><p>En la mesa, los ingredientes de la región se convierten en recuerdos y convivencia.</p></figcaption>
+        </figure>
+    </div>
+</section>
+
+<section class="section flavors" id="sabores">
+    <div class="section-heading">
+        <p class="eyebrow">Aculco mágico también se saborea</p>
+        <h2>Gastronomía que reúne</h2>
+        <p>Los sabores locales nacen de los ingredientes, la temporada y las recetas que cada familia conserva.</p>
+    </div>
+    <div class="flavors__grid">
+        <article class="feature-card">
+            <img src="imagenes/ACULCO2.webp" alt="Quesos de distintos sabores elaborados en Aculco" loading="lazy">
+            <div class="feature-card__body">
+                <p class="eyebrow">Producto local</p>
+                <h3>Quesos de Aculco</h3>
+                <p>Aculco es conocido por la elaboración de quesos. Puedes encontrarlos en distintos estilos y disfrutarlos solos o como parte de una comida.</p>
+            </div>
+        </article>
+        <article class="recipe-card" id="recetario">
+            <p class="eyebrow">Recetario para compartir</p>
+            <h3>Quelites con salsa verde</h3>
+            <p>Una preparación casera inspirada en ingredientes de la cocina mexicana. Las recetas pueden cambiar según la familia y lo que ofrece la temporada.</p>
+            <details>
+                <summary>Ver ingredientes y preparación</summary>
+                <div class="recipe-details">
+                    <h4>Ingredientes sugeridos</h4>
+                    <ul><li>Quelites limpios</li><li>Tomatillos</li><li>Chile al gusto</li><li>Cebolla, ajo y sal</li></ul>
+                    <h4>Preparación</h4>
+                    <ol><li>Cuece los tomatillos con el chile y licúalos con cebolla y ajo.</li><li>Cocina la salsa unos minutos y agrega los quelites.</li><li>Deja que se suavicen y sirve caliente, por ejemplo, con tortillas.</li></ol>
+                </div>
+            </details>
+        </article>
+    </div>
+</section>
+
+<section class="section section--tinted" id="glosario">
+    <div class="section-heading">
+        <p class="eyebrow">Una lengua que merece escucharse</p>
+        <h2>Glosario de palabras otomíes verificadas por hablantes</h2>
+        <p>Palabras en español y hñähñu compartidas y verificadas por hablantes.</p>
+    </div>
+    <label class="search-label" for="glossary-search">Busca una palabra en español o hñähñu</label>
+    <input class="search-input" id="glossary-search" type="search" placeholder="Por ejemplo: agua o Dehe" autocomplete="off">
+    <div class="table-wrap" role="region" aria-label="Glosario español-hñähñu" tabindex="0">
+        <table class="glossary-table">
+            <thead>
+                <tr><th scope="col">Español</th><th scope="col">Hñähñu</th></tr>
+            </thead>
+            <tbody id="glossary-list">
+                <tr data-search="hola jamadi"><td>Hola</td><td>Jamadi</td></tr>
+                <tr data-search="agua dehe"><td>Agua</td><td>Dehe</td></tr>
+                <tr data-search="casa ngu"><td>Casa</td><td>Ngu</td></tr>
+                <tr data-search="maíz maiz detha"><td>Maíz</td><td>Detha</td></tr>
+                <tr data-search="sol hyadi"><td>Sol</td><td>Hyadi</td></tr>
+                <tr data-search="luna zänä"><td>Luna</td><td>Zänä</td></tr>
+                <tr data-search="tierra hai"><td>Tierra</td><td>Hai</td></tr>
+                <tr data-search="niño nina ts'unt'u"><td>Niño</td><td>Ts'unt'u</td></tr>
+                <tr data-search="gracias jamädi"><td>Gracias</td><td>Jamädi</td></tr>
+                <tr data-search="comunidad hñähñu"><td>Comunidad</td><td>Hñähñu</td></tr>
+            </tbody>
+        </table>
+    </div>
+    <p class="search-empty" id="search-empty" hidden>No encontramos coincidencias. Prueba con otra palabra.</p>
+</section>
+
+<section class="section results" id="resultados">
+    <div class="section-heading">
+        <p class="eyebrow">Lo que nos cuenta la encuesta</p>
+        <h2>Conocimiento sobre la cultura otomí</h2>
+        <p>Resultados de una encuesta escolar sobre cultura, lengua, gastronomía y preservación en Aculco.</p>
+    </div>
+    <p class="chart-instructions">Pasa el cursor sobre una sección para ver su dato; también puedes enfocar una gráfica y usar las flechas del teclado.</p>
+    <div class="results-grid">
+        <article class="chart-card">
+            <h3>¿Has escuchado hablar de la cultura otomí de Aculco?</h3>
+            <canvas class="donut-chart" data-question="¿Has escuchado hablar de la cultura otomí de Aculco?" data-values='[{"label":"Sí","value":75},{"label":"No","value":15},{"label":"No estoy seguro(a)","value":10}]' role="img" tabindex="0" aria-label="Gráfica 1: Sí 75 por ciento, No 15 por ciento, No estoy seguro(a) 10 por ciento."></canvas>
+            <ul class="chart-legend">
+                <li><span class="legend-swatch legend-swatch--yes"></span><span>Sí</span><strong>75 %</strong></li>
+                <li><span class="legend-swatch legend-swatch--no"></span><span>No</span><strong>15 %</strong></li>
+                <li><span class="legend-swatch legend-swatch--maybe"></span><span>No estoy seguro(a)</span><strong>10 %</strong></li>
+            </ul>
+        </article>
+        <article class="chart-card">
+            <h3>¿Conoces alguna tradición de la cultura otomí?</h3>
+            <canvas class="donut-chart" data-question="¿Conoces alguna tradición de la cultura otomí?" data-values='[{"label":"Sí","value":40},{"label":"No","value":35},{"label":"He escuchado hablar de ella","value":25}]' role="img" tabindex="0" aria-label="Gráfica 2: Sí 40 por ciento, No 35 por ciento, He escuchado hablar de ella 25 por ciento."></canvas>
+            <ul class="chart-legend">
+                <li><span class="legend-swatch legend-swatch--yes"></span><span>Sí</span><strong>40 %</strong></li>
+                <li><span class="legend-swatch legend-swatch--no"></span><span>No</span><strong>35 %</strong></li>
+                <li><span class="legend-swatch legend-swatch--maybe"></span><span>He escuchado hablar de ella</span><strong>25 %</strong></li>
+            </ul>
+        </article>
+        <article class="chart-card">
+            <h3>¿Conoces alguna palabra o expresión en lengua otomí?</h3>
+            <canvas class="donut-chart" data-question="¿Conoces alguna palabra o expresión en lengua otomí?" data-values='[{"label":"Sí","value":25},{"label":"No","value":50},{"label":"Algunas","value":25}]' role="img" tabindex="0" aria-label="Gráfica 3: Sí 25 por ciento, No 50 por ciento, Algunas 25 por ciento."></canvas>
+            <ul class="chart-legend">
+                <li><span class="legend-swatch legend-swatch--yes"></span><span>Sí</span><strong>25 %</strong></li>
+                <li><span class="legend-swatch legend-swatch--no"></span><span>No</span><strong>50 %</strong></li>
+                <li><span class="legend-swatch legend-swatch--maybe"></span><span>Algunas</span><strong>25 %</strong></li>
+            </ul>
+        </article>
+        <article class="chart-card">
+            <h3>¿Conoces algún platillo tradicional?</h3>
+            <canvas class="donut-chart" data-question="¿Conoces algún platillo tradicional?" data-values='[{"label":"Sí","value":60},{"label":"No","value":20},{"label":"Algunos","value":20}]' role="img" tabindex="0" aria-label="Gráfica 4: Sí 60 por ciento, No 20 por ciento, Algunos 20 por ciento."></canvas>
+            <ul class="chart-legend">
+                <li><span class="legend-swatch legend-swatch--yes"></span><span>Sí</span><strong>60 %</strong></li>
+                <li><span class="legend-swatch legend-swatch--no"></span><span>No</span><strong>20 %</strong></li>
+                <li><span class="legend-swatch legend-swatch--maybe"></span><span>Algunos</span><strong>20 %</strong></li>
+            </ul>
+        </article>
+        <article class="chart-card">
+            <h3>¿Has observado artesanías o bordados relacionados con la cultura otomí?</h3>
+            <canvas class="donut-chart" data-question="¿Has observado artesanías o bordados relacionados con la cultura otomí?" data-values='[{"label":"Sí","value":70},{"label":"No","value":10},{"label":"No estoy seguro(a)","value":20}]' role="img" tabindex="0" aria-label="Gráfica 5: Sí 70 por ciento, No 10 por ciento, No estoy seguro(a) 20 por ciento."></canvas>
+            <ul class="chart-legend">
+                <li><span class="legend-swatch legend-swatch--yes"></span><span>Sí</span><strong>70 %</strong></li>
+                <li><span class="legend-swatch legend-swatch--no"></span><span>No</span><strong>10 %</strong></li>
+                <li><span class="legend-swatch legend-swatch--maybe"></span><span>No estoy seguro(a)</span><strong>20 %</strong></li>
+            </ul>
+        </article>
+        <article class="chart-card">
+            <h3>¿Consideras que la inteligencia artificial puede ayudar a documentar la cultura otomí?</h3>
+            <canvas class="donut-chart" data-question="¿Consideras que la inteligencia artificial puede ayudar a documentar la cultura otomí?" data-values='[{"label":"Sí","value":70},{"label":"No","value":10},{"label":"No sé","value":20}]' role="img" tabindex="0" aria-label="Gráfica 6: Sí 70 por ciento, No 10 por ciento, No sé 20 por ciento."></canvas>
+            <ul class="chart-legend">
+                <li><span class="legend-swatch legend-swatch--yes"></span><span>Sí</span><strong>70 %</strong></li>
+                <li><span class="legend-swatch legend-swatch--no"></span><span>No</span><strong>10 %</strong></li>
+                <li><span class="legend-swatch legend-swatch--maybe"></span><span>No sé</span><strong>20 %</strong></li>
+            </ul>
+        </article>
+    </div>
+    <aside class="interpretation">
+        <p class="eyebrow">¿Qué significan estos datos?</p>
+        <h3>Interpretación de resultados</h3>
+        <p>La mayoría de los estudiantes encuestados ha escuchado hablar de la cultura otomí y reconoce elementos como las artesanías, los bordados y algunos platillos tradicionales. Sin embargo, el conocimiento de la lengua presenta un reto: la mitad indicó no conocer ninguna palabra o expresión en hñähñu. Esto refuerza la importancia de fortalecer las estrategias de difusión y preservación cultural.</p>
+        <p>Los resultados también muestran una actitud positiva hacia las tecnologías digitales y la inteligencia artificial como posibles herramientas para documentar y conservar el patrimonio cultural de Aculco. El documento del proyecto señala además la preocupación por el conocimiento limitado entre los jóvenes; esa observación no corresponde a una pregunta específica de estas seis gráficas.</p>
+        <p class="results-note">Porcentajes de las respuestas compartidas para el proyecto escolar. No se especifica el número de participantes.</p>
+    </aside>
+</section>
+
+<section class="section preservation" id="propuestas">
+    <div class="section-heading">
+        <p class="eyebrow">El patrimonio se cuida en comunidad</p>
+        <h2>¿Cómo podemos preservarlo?</h2>
+        <p>Pequeñas acciones ayudan a que la cultura siga presente y llegue a nuevas generaciones.</p>
+    </div>
+    <div class="action-grid">
+        <article><span aria-hidden="true">01</span><h3>Escuchar y aprender</h3><p>Acercarnos a hablantes y aprender la lengua con respeto.</p></article>
+        <article><span aria-hidden="true">02</span><h3>Compartir saberes</h3><p>Apoyar talleres, relatos, música y actividades comunitarias.</p></article>
+        <article><span aria-hidden="true">03</span><h3>Valorar lo local</h3><p>Conocer las artesanías, la cocina y el trabajo de productores de Aculco.</p></article>
+    </div>
+</section>
+</main>
+
+<footer class="site-footer">
+    <a class="back-to-top" href="#inicio">Volver al inicio ↑</a>
+    <p>Museo Digital de la Cultura Otomí de Aculco</p>
+    <p>CECyTEM Plantel Aculco · Proyecto escolar</p>
+</footer>
+
+<dialog class="image-dialog" aria-label="Imagen ampliada">
+    <button class="image-dialog__close" type="button" aria-label="Cerrar imagen">×</button>
+    <img src="" alt="">
+    <p></p>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
